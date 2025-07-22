@@ -11,3 +11,13 @@ After that, click on the controller to open the page.
 
 Use redstone signals to make it work.
 <img width="1232" height="1755" alt="3924ab2ee6526448a61bcbfd3db8c94c" src="https://github.com/user-attachments/assets/e8f27c02-1ae9-4af4-b6ee-ae70408c6379" />
+
+# Mass Genetator
+The Mass Genetator is a device used to generate gravity and only works properly on physical structures
+<img width="1372" height="845" alt="image" src="https://github.com/user-attachments/assets/ef9d87b7-4cbc-4859-b140-d56b24f80788" />
+
+# Hall thruster
+The Hall thruster is a thruster with customizable thrust, and it also only works on physical structures
+<img width="573" height="533" alt="image" src="https://github.com/user-attachments/assets/6c329558-212a-4722-a1a9-b2020ab6378b" />
+
+
