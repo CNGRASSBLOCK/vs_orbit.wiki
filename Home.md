@@ -1,4 +1,4 @@
-# Welcome to the vs_orbit wiki!
+# Welcome to the VS Orbit wiki!
 
 This wiki will teach you how to use this mod
 
