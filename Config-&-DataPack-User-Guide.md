@@ -21,7 +21,8 @@ If you want to use DataPack to modify or add a orbit of a dimension, your data p
 Among them, XXX is the string following the dimension ID after the colon.
 The format of the orbit data is as follows:
 
-#### gaia_bh_1.json
+``gaia_bh_1.json``
+
     {
       "planet_data": {
         "BH1 B": {
